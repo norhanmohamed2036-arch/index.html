@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="pageTitle">الراية لخدمات الطباعة | ALRAYA TYPING CENTER</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #0f294a;
+            --secondary: #c59b27;
+            --light-bg: #f4f7fa;
+            --white: #ffffff;
+            --text-dark: #1e293b;
+            --text-muted: #64748b;
+            --whatsapp: #25d366;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Tajawal', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--light-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 15px 5%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo h1 {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: var(--white);
+        }
+
+        .logo span {
+            display: block;
+            font-size: 0.85rem;
+            color: var(--secondary);
+            letter-spacing: 1px;
+            font-weight: 700;
+        }
+
+        .nav-container {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--secondary);
+        }
+
+        .lang-switch {
+            background: transparent;
+            color: var(--white);
+            border: 1.5px solid var(--secondary);
+            padding: 6px 14px;
+            border-radius: 6px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: all 0.3s ease;
+        }
+
+        .lang-switch:hover {
+            background-color: var(--secondary);
+            color: var(--primary);
+        }
+
+        .hero {
+            background: linear-gradient(rgba(15, 41, 74, 0.88), rgba(15, 41, 74, 0.92)),
+                        url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1350&q=80') center/cover;
+            color: var(--white);
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            font-weight: 800;
+        }
+
+        .hero .en-title {
+            color: var(--secondary);
+            font-size: 1.3rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: 0 auto 30px;
+            font-size: 1.15rem;
+            color: #e2e8f0;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--secondary);
+            color: var(--primary);
+            padding: 12px 30px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.05rem;
+            transition: transform 0.3s, background 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #d8ad34;
+            transform: translateY(-2px);
+        }
+
+        .section {
+            padding: 70px 5%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h3 {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        .section-title .line {
+            width: 70px;
+            height: 4px;
+            background: var(--secondary);
+            margin: auto;
+            border-radius: 2px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .service-card {
+            background: var(--white);
+            padding: 30px 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border-top: 4px solid var(--primary);
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-top-color: var(--secondary);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+
+        .service-icon {
+            width: 65px;
+            height: 65px;
+            background: rgba(15, 41, 74, 0.08);
+            color: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.6rem;
+            margin: 0 auto 20px;
+            transition: 0.3s;
+        }
+
+        .service-card:hover .service-icon {
+            background: var(--primary);
+            color: var(--secondary);
+        }
+
+        .service-card h4 {
+            font-size: 1.25rem;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        .service-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .contact-section {
+            background-color: var(--white);
+            border-radius: 12px;
+            padding: 40px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .contact-info h4 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 18px;
+            font-size: 1.05rem;
+        }
+
+        .info-item > i {
+            color: var(--secondary);
+            font-size: 1.3rem;
+            width: 25px;
+            text-align: center;
+            margin-top: 3px;
+        }
+
+        .info-item a {
+            color: var(--text-dark);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .info-item a:hover {
+            color: var(--primary);
+            text-decoration: underline;
+        }
+
+        .phone-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            width: 100%;
+        }
+
+        .phone-row {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .phone-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            direction: ltr;
+            unicode-bidi: isolate;
+            color: var(--primary);
+            font-weight: 700;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .phone-link:hover {
+            color: var(--secondary);
+            text-decoration: underline;
+        }
+
+        .wa-inline-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background-color: var(--whatsapp);
+            color: #ffffff !important;
+            padding: 4px 11px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-decoration: none !important;
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .wa-inline-btn:hover {
+            background-color: #1eb958;
+            transform: translateY(-1px);
+        }
+
+        .map-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 8px;
+            padding: 10px 16px;
+            border-radius: 6px;
+            background-color: rgba(15, 41, 74, 0.08);
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.95rem;
+            transition: background-color 0.25s;
+        }
+
+        .map-btn:hover {
+            background-color: rgba(15, 41, 74, 0.15);
+        }
+
+        .contact-form input,
+        .contact-form select,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px 15px;
+            margin-bottom: 15px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            font-size: 1rem;
+        }
+
+        .contact-form input:focus,
+        .contact-form select:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 25px;
+            inset-inline-start: 25px;
+            background-color: var(--whatsapp);
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+            z-index: 1000;
+            text-decoration: none;
+            transition: transform 0.3s;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+
+        footer {
+            background-color: var(--primary);
+            color: #cbd5e1;
+            text-align: center;
+            padding: 25px 15px;
+            margin-top: 50px;
+            font-size: 0.95rem;
+        }
+
+        @media (max-width: 768px) {
+            nav ul { display: none; }
+            .hero h2 { font-size: 1.9rem; }
+            .contact-section { padding: 25px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1 data-i18n="brandName">الراية لخدمات الطباعة</h1>
+            <span>ALRAYA TYPING CENTER</span>
+        </div>
+        <div class="nav-container">
+            <nav>
+                <ul>
+                    <li><a href="#home" data-i18n="navHome">الرئيسية</a></li>
+                    <li><a href="#services" data-i18n="navServices">خدماتنا</a></li>
+                    <li><a href="#contact" data-i18n="navContact">اطلب معاملة</a></li>
+                </ul>
+            </nav>
+            <button type="button" class="lang-switch" id="langToggle" aria-label="Switch Language">
+                <i class="fas fa-globe"></i>
+                <span id="langLabel">English</span>
+            </button>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <h2 data-i18n="heroTitle">الراية لخدمات الطباعة وتخليص المعاملات</h2>
+        <span class="en-title">ALRAYA TYPING CENTER</span>
+        <p data-i18n="heroDesc">شريكك الموثوق لإنجاز كافة المعاملات الحكومية، الرخص التجارية، الإقامات، والتصديقات بسرعة ودقة عالية.</p>
+        <a href="#contact" class="btn" data-i18n="heroBtn">ابدأ معاملتك الآن</a>
+    </section>
+
+    <section class="section" id="services">
+        <div class="section-title">
+            <h3 data-i18n="servicesTitle">خدماتنا المتميزة</h3>
+            <div class="line"></div>
+        </div>
+        <div class="services-grid" id="servicesGrid"></div>
+    </section>
+
+    <section class="section" id="contact">
+        <div class="contact-section">
+            <div class="contact-info">
+                <h4 data-i18n="contactHeading">تواصل معنا مباشرة</h4>
+                <p style="color: var(--text-muted); margin-bottom: 25px;" data-i18n="contactSub">فريقنا جاهز للرد على استفساراتكم وإنجاز معاملاتكم في أسرع وقت.</p>
+
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <a href="https://www.google.com/maps?q=25.5632042,55.5537123&z=17&hl=en" target="_blank" rel="noopener noreferrer" data-i18n="addressText">
+                        الإمارات العربية المتحدة (أم القيوين - الراس 1 - مقابل اللولو القديم)
+                    </a>
+                </div>
+
+                <div class="info-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <div class="phone-list">
+                        <div class="phone-row">
+                            <a href="tel:+971503124398" class="phone-link" title="اتصل الآن">
+                                <i class="fas fa-phone"></i>
+                                <span>+971 50 3124398</span>
+                            </a>
+                            <a
+                                href="https://wa.me/971503124398?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%A9%20%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9."
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="wa-inline-btn"
+                                title="WhatsApp"
+                            >
+                                <i class="fab fa-whatsapp"></i>
+                                <span data-i18n="waBtnText">واتساب</span>
+                            </a>
+                        </div>
+
+                        <div class="phone-row">
+                            <a href="tel:+97166786093" class="phone-link" title="اتصل الآن">
+                                <i class="fas fa-phone"></i>
+                                <span>+971 66786093</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <a href="mailto:alrayatyping@gmail.com">alrayatyping@gmail.com</a>
+                </div>
+
+                <div class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <span data-i18n="hoursText">الإثنين - السبت: 8:00 صباحاً - 10:00 مساءً</span>
+                </div>
+
+                <a href="https://www.google.com/maps/place/%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%A9+%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA+%D8%A7%D9%84%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9+ALRaya+Typing+Services%E2%80%AD/@25.563182,55.55366,52m/data=!3m1!1e3!4m12!1m5!3m4!2zMjXCsDMzJzQ3LjUiTiA1NcKwMzMnMTMuNCJF!8m2!3d25.5632042!4d55.5537123!3m5!1s0x3ef5ff7692315033:0xd2386b0f9b3ef6af!8m2!3d25.5632481!4d55.5537517!16s%2Fg%2F11txf3hmdn?hl=en&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="map-btn">
+                    <i class="fas fa-location-dot"></i>
+                    <span data-i18n="mapBtnText">فتح الموقع على خرائط جوجل</span>
+                </a>
+            </div>
+
+            <div class="contact-form">
+                <h4 style="color: var(--primary); margin-bottom: 15px;" data-i18n="formHeading">أرسل طلب معاملة عبر واتساب</h4>
+                <form id="waForm">
+                    <input type="text" id="clientName" placeholder="الاسم الكامل" required>
+                    <input type="tel" id="clientPhone" placeholder="رقم الهاتف" required>
+                    <select id="serviceType" required></select>
+                    <textarea id="clientNotes" rows="3" placeholder="تفاصيل إضافية (اختياري)..."></textarea>
+                    <button type="submit" class="btn" style="width: 100%;">
+                        <span data-i18n="submitBtnText">إرسال الطلب عبر واتساب</span> <i class="fab fa-whatsapp"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <a href="https://wa.me/971503124398" class="whatsapp-float" target="_blank" rel="noopener noreferrer" title="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <footer>
+        <p data-i18n="footerText">جميع الحقوق محفوظة &copy; 2026 <strong>الراية لخدمات الطباعة - ALRAYA TYPING CENTER</strong></p>
+    </footer>
+
+    <script>
+        (function () {
+            const translations = {
+                ar: {
+                    pageTitle: "الراية لخدمات الطباعة | ALRAYA TYPING CENTER",
+                    brandName: "الراية لخدمات الطباعة",
+                    navHome: "الرئيسية",
+                    navServices: "خدماتنا",
+                    navContact: "اطلب معاملة",
+                    langSwitchLabel: "English",
+                    heroTitle: "الراية لخدمات الطباعة وتخليص المعاملات",
+                    heroDesc: "شريكك الموثوق لإنجاز كافة المعاملات الحكومية، الرخص التجارية، الإقامات، والتصديقات بسرعة ودقة عالية.",
+                    heroBtn: "ابدأ معاملتك الآن",
+                    servicesTitle: "خدماتنا المتميزة",
+                    contactHeading: "تواصل معنا مباشرة",
+                    contactSub: "فريقنا جاهز للرد على استفساراتكم وإنجاز معاملاتكم في أسرع وقت.",
+                    addressText: "الإمارات العربية المتحدة (أم القيوين - الراس 1 - مقابل اللولو القديم)",
+                    waBtnText: "واتساب",
+                    hoursText: "الإثنين - السبت: 8:00 صباحاً - 10:00 مساءً",
+                    mapBtnText: "فتح الموقع على خرائط جوجل",
+                    formHeading: "أرسل طلب معاملة عبر واتساب",
+                    namePlaceholder: "الاسم الكامل",
+                    phonePlaceholder: "رقم الهاتف",
+                    selectPlaceholder: "(اختر الخدمة المطلوبة...)",
+                    notesPlaceholder: "تفاصيل إضافية (اختياري)...",
+                    submitBtnText: "إرسال الطلب عبر واتساب",
+                    footerText: 'جميع الحقوق محفوظة &copy; 2026 <strong>الراية لخدمات الطباعة - ALRAYA TYPING CENTER</strong>',
+                    services: [
+                        {
+                            icon: "fa-briefcase",
+                            title: "تخليص معاملات ووزارة العمل",
+                            desc: "إنجاز كافة معاملات الموارد البشرية والتوطين، تصاريح العمل، وعقود العمال بكل سهولة."
+                        },
+                        {
+                            icon: "fa-id-card",
+                            title: "الفحص الطبي والهوية والإقامات",
+                            desc: "طباعة طلبات الفحص الطبي، الهوية الإماراتية، إصدار وتجديد الإقامات، والتأمين الصحي."
+                        },
+                        {
+                            icon: "fa-user-check",
+                            title: "العمالة المساعدة",
+                            desc: "إصدار وتجديد إقامات العمالة المساعدة وخدمات الإلغاء وبلاغ الهروب."
+                        },
+                        {
+                            icon: "fa-building",
+                            title: "الكهرباء والدفاع المدني",
+                            desc: "معاملات هيئة الكهرباء والمياه، ومعاملات الدفاع المدني وعقود الإيجار."
+                        },
+                        {
+                            icon: "fa-shield-alt",
+                            title: "الموافقات الأمنية وجميع التصديقات",
+                            desc: "متابعة واستخراج الموافقات الأمنية وتصديق كافة المستندات والشهادات الرسمية."
+                        },
+                        {
+                            icon: "fa-car",
+                            title: "المخالفات المرورية والتجديد",
+                            desc: "دفع المخالفات المرورية، وتجديد ملكيات المركبات ورخص القيادة."
+                        },
+                        {
+                            icon: "fa-landmark",
+                            title: "شهادات أملاك",
+                            desc: "إصدار شهادات أملاك للسبع إمارات بالإضافة إلى شهادات أملاك الرخص التجارية."
+                        },
+                        {
+                            icon: "fa-award",
+                            title: "إصدار وتجديد الرخص التجارية",
+                            desc: "تأسيس الشركات، إصدار وتجديد الرخص التجارية، وتوفير خدمات وكيل الخدمات المعتمد."
+                        },
+                        {
+                            icon: "fa-scale-balanced",
+                            title: "خدمات المحاكم",
+                            desc: "الوكالات العامة والخاصة وشهادات استمرارية زواج وعدم زواج وإثبات طلاق وإثبات عدم عمل وإقرارات الإعالة."
+                        }
+                    ]
+                },
+                en: {
+                    pageTitle: "ALRAYA TYPING CENTER | Typing & Transaction Services",
+                    brandName: "ALRAYA TYPING CENTER",
+                    navHome: "Home",
+                    navServices: "Services",
+                    navContact: "Request Service",
+                    langSwitchLabel: "العربية",
+                    heroTitle: "Alraya Typing & Government Transaction Services",
+                    heroDesc: "Your trusted partner for completing government transactions, trade licenses, visas, and attestations with speed and accuracy.",
+                    heroBtn: "Start Your Transaction",
+                    servicesTitle: "Our Featured Services",
+                    contactHeading: "Contact Us Directly",
+                    contactSub: "Our team is ready to respond to your inquiries and complete your transactions promptly.",
+                    addressText: "United Arab Emirates (Umm Al Quwain - Al Raas 1 - Opposite Old Lulu)",
+                    waBtnText: "WhatsApp",
+                    hoursText: "Monday - Saturday: 8:00 AM - 10:00 PM",
+                    mapBtnText: "Open Location on Google Maps",
+                    formHeading: "Send a Service Request via WhatsApp",
+                    namePlaceholder: "Full Name",
+                    phonePlaceholder: "Phone Number",
+                    selectPlaceholder: "(Select required service...)",
+                    notesPlaceholder: "Additional details (optional)...",
+                    submitBtnText: "Send Request via WhatsApp",
+                    footerText: 'All Rights Reserved &copy; 2026 <strong>ALRAYA TYPING CENTER - الراية لخدمات الطباعة</strong>',
+                    services: [
+                        {
+                            icon: "fa-briefcase",
+                            title: "MOHRE & Labor Transactions",
+                            desc: "Complete Ministry of Human Resources & Emiratisation transactions, work permits, and labor contracts smoothly."
+                        },
+                        {
+                            icon: "fa-id-card",
+                            title: "Medical Fitness, Emirates ID & Visas",
+                            desc: "Medical fitness typing, Emirates ID applications, visa issuance/renewal, and health insurance."
+                        },
+                        {
+                            icon: "fa-user-check",
+                            title: "Domestic Workers Services",
+                            desc: "Issuance and renewal of domestic worker visas, cancellation services, and absconding reports."
+                        },
+                        {
+                            icon: "fa-building",
+                            title: "Utilities & Civil Defense",
+                            desc: "Electricity and water authority transactions, Civil Defense approvals, and tenancy contracts."
+                        },
+                        {
+                            icon: "fa-shield-alt",
+                            title: "Security Approvals & Attestations",
+                            desc: "Follow-up and issuance of security approvals plus attestation of official documents and certificates."
+                        },
+                        {
+                            icon: "fa-car",
+                            title: "Traffic Fines & Vehicle Renewal",
+                            desc: "Traffic fine payments, vehicle registration (Mulkiya) renewal, and driving license services."
+                        },
+                        {
+                            icon: "fa-landmark",
+                            title: "Property Ownership Certificates",
+                            desc: "Issuing property certificates across all seven emirates as well as trade license property certificates."
+                        },
+                        {
+                            icon: "fa-award",
+                            title: "Trade Licenses & Local Service Agent",
+                            desc: "Company formation, trade license issuance and renewal, and accredited Local Service Agent services."
+                        },
+                        {
+                            icon: "fa-scale-balanced",
+                            title: "Court & Notary Services",
+                            desc: "General and special power of attorney, marital status certificates, divorce proof, non-working proof, and dependency declarations."
+                        }
+                    ]
+                }
+            };
+
+            let currentLang = "ar";
+
+            function setLanguage(lang) {
+                currentLang = lang;
+                const pack = translations[lang];
+                if (!pack) return;
+
+                document.documentElement.lang = lang;
+                document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+                document.title = pack.pageTitle;
+
+                document.querySelectorAll("[data-i18n]").forEach((el) => {
+                    const key = el.getAttribute("data-i18n");
+                    if (!Object.prototype.hasOwnProperty.call(pack, key)) return;
+                    if (key === "footerText") {
+                        el.innerHTML = pack[key];
+                    } else {
+                        el.textContent = pack[key];
+                    }
+                });
+
+                const langLabel = document.getElementById("langLabel");
+                if (langLabel) langLabel.textContent = pack.langSwitchLabel;
+
+                const nameInput = document.getElementById("clientName");
+                const phoneInput = document.getElementById("clientPhone");
+                const notesInput = document.getElementById("clientNotes");
+                if (nameInput) nameInput.placeholder = pack.namePlaceholder;
+                if (phoneInput) phoneInput.placeholder = pack.phonePlaceholder;
+                if (notesInput) notesInput.placeholder = pack.notesPlaceholder;
+
+                const grid = document.getElementById("servicesGrid");
+                if (grid) {
+                    grid.innerHTML = pack.services
+                        .map(
+                            (srv) => `
+                        <div class="service-card">
+                            <div class="service-icon"><i class="fas ${srv.icon}"></i></div>
+                            <h4>${srv.title}</h4>
+                            <p>${srv.desc}</p>
+                        </div>
+                    `
+                        )
+                        .join("");
+                }
+
+                const select = document.getElementById("serviceType");
+                if (select) {
+                    const selectedIdx = select.selectedIndex;
+                    select.innerHTML =
+                        `<option value="" disabled>${pack.selectPlaceholder}</option>` +
+                        pack.services
+                            .map((srv) => `<option value="${srv.title}">${srv.title}</option>`)
+                            .join("");
+                    if (selectedIdx > 0 && selectedIdx <= pack.services.length) {
+                        select.selectedIndex = selectedIdx;
+                    } else {
+                        select.selectedIndex = 0;
+                    }
+                }
+            }
+
+            const toggleBtn = document.getElementById("langToggle");
+            if (toggleBtn) {
+                toggleBtn.addEventListener("click", function () {
+                    setLanguage(currentLang === "ar" ? "en" : "ar");
+                });
+            }
+
+            const waForm = document.getElementById("waForm");
+            if (waForm) {
+                waForm.addEventListener("submit", function (e) {
+                    e.preventDefault();
+                    const waNumber = "971503124398";
+                    const name = (document.getElementById("clientName")?.value || "").trim();
+                    const phone = (document.getElementById("clientPhone")?.value || "").trim();
+                    const service = document.getElementById("serviceType")?.value || "";
+                    const notes = (document.getElementById("clientNotes")?.value || "").trim();
+
+                    const body =
+                        currentLang === "ar"
+                            ? `مرحباً مكتب الراية لخدمات الطباعة،\nالاسم: ${name}\nالهاتف: ${phone}\nالخدمة: ${service}\nملاحظات: ${notes || "لا يوجد"}`
+                            : `Hello Alraya Typing Center,\nName: ${name}\nPhone: ${phone}\nService: ${service}\nNotes: ${notes || "None"}`;
+
+                    window.open(`https://wa.me/${waNumber}?text=${encodeURIComponent(body)}`, "_blank", "noopener,noreferrer");
+                });
+            }
+
+            setLanguage("ar");
+        })();
+    </script>
+</body>
+</html>
